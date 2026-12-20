@@ -1,30 +1,40 @@
 # Notch Island
 
-Плеер и системные уведомления в вырезе камеры MacBook, в стиле Dynamic Island.
+A music player and system notifications in the MacBook camera notch, in the style of the Dynamic Island.
 
-## Установка и обновление
+## Install and update
 
-Открой Терминал и выполни:
+Open Terminal and run:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/Ururu1000/NotchIsland-releases/main/install.sh | bash
 ```
 
-Скрипт скачает последнюю версию, установит её в «Программы» и запустит.
-Нужен MacBook с вырезом (Apple Silicon) и macOS 14.2 или новее; баннеры AirPods и фокуса работают на macOS 26.
+The script downloads the latest version, installs it in Applications and launches it. Run the same command again to update.
 
-## Что умеет
+Requires a MacBook with a notch (Apple Silicon) and macOS 14.2 or later. The AirPods and Focus banners need macOS 26.
 
-- Плеер для Spotify, Музыки, браузеров и других плееров: обложка, перемотка, управление.
-- Синхронный текст песни с подсветкой слов (LRCLIB).
-- Свайпы двумя пальцами: трек и громкость.
-- Таймер, полка для файлов, история буфера обмена, режим «не спать».
-- Индикаторы громкости, яркости, зарядки, подключения AirPods с зарядом каждого наушника, статус фокуса.
+## Features
 
-## Приватность
+- A player for Spotify, Apple Music, browsers and other players: artwork, seeking and playback controls.
+- Synced lyrics with word-by-word highlighting, from LRCLIB.
+- Two-finger swipes to change the track and the volume.
+- Timer, file shelf, clipboard history and Keep Awake.
+- Volume, brightness, charging and Focus indicators, and AirPods connection with the charge of each bud and the case.
 
-Приложение ничего не собирает и не отправляет. Единственный сетевой запрос — поиск текста текущей песни на [LRCLIB](https://lrclib.net). История буфера обмена и полка файлов хранятся только в памяти и очищаются при выходе.
+## Permissions
 
-## Удаление
+macOS asks for these on first use:
 
-Выйди из приложения (правый клик по островку → Quit) и удали `NotchIsland.app` из «Программ».
+- **Automation** for Spotify and Music, so the island can read and control the current song.
+- **System audio recording**, so the bars move with the music. Nothing is recorded or saved.
+
+Optional: enable Notch Island in **System Settings → Privacy & Security → Accessibility** to replace the volume and brightness indicators and to hide the system AirPods and Focus banners.
+
+## Privacy
+
+The app collects and sends nothing. Its only network request looks up lyrics for the current song on [LRCLIB](https://lrclib.net). Clipboard history and the file shelf live only in memory and are cleared on quit.
+
+## Uninstall
+
+Quit the app (right-click the island → **Quit Notch Island**) and delete `NotchIsland.app` from Applications.
