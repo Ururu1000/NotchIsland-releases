@@ -4,6 +4,8 @@ Formerly Notch Island. Copies of it update to Skerrio by themselves and keep the
 
 A music player and system notifications in the MacBook camera notch, in the style of the Dynamic Island.
 
+**[skerrio.pages.dev](https://skerrio.pages.dev)** shows it at work: point at the notch and try it.
+
 ## Install and update
 
 Open Terminal and run:
