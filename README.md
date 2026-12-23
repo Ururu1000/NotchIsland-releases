@@ -1,4 +1,6 @@
-# Notch Island
+# Skerrio
+
+Formerly Notch Island. Copies of it update to Skerrio by themselves and keep their settings and permissions.
 
 A music player and system notifications in the MacBook camera notch, in the style of the Dynamic Island.
 
@@ -55,8 +57,8 @@ Each one is optional, and **Settings → Permissions** shows what is allowed:
 
 ## Privacy
 
-The app collects nothing about you. It goes online for four things: lyrics for the current song from [LRCLIB](https://lrclib.net), the song's cover from Spotify, new versions from GitHub, twice a day, and, with messages on, the icons of apps that aren't on the Mac from the App Store, which gets the app's name and nothing else. Messages are kept in memory only, until you have seen them. Questions from agents stay on your Mac. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+The app collects nothing about you. It goes online for four things: lyrics for the current song from [LRCLIB](https://lrclib.net), the song's cover from Spotify, new versions from GitHub, every 15 minutes, and, with messages on, the icons of apps that aren't on the Mac from the App Store, which gets the app's name and nothing else. Messages are kept in memory only, until you have seen them. Questions from agents stay on your Mac. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
 
 ## Uninstall
 
-If you connected an agent, disconnect it first (**Settings → Agents**), and turn off **Open at login**. Then quit the app (right-click the island → **Quit Notch Island**) and delete `NotchIsland.app` from Applications.
+If you connected an agent, disconnect it first (**Settings → Agents**), and turn off **Open at login**. Then quit the app (right-click the island → **Quit Skerrio**) and delete **Skerrio** from Applications (the file itself is still called `NotchIsland.app`).
