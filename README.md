@@ -46,7 +46,7 @@ Synced lyrics from LRCLIB light up as they are sung. Click a line to jump to it.
 <td valign="top">
 <img src="images/files.webp" alt="The file shelf in the notch">
 <h3>A pocket for files</h3>
-Drag files in, change apps, drag them out. New screenshots land here by themselves. Clipboard history, a timer and Keep Awake are one click away.
+Drag files in, change apps, drag them out or send them with AirDrop. New screenshots land here by themselves. Clipboard history and a timer are one click away.
 </td>
 <td valign="top">
 <img src="images/airpods.webp" alt="AirPods connected, with the charge of each bud and the case">
@@ -64,6 +64,18 @@ Permission requests and questions from Claude Code, Codex, opencode, Qwen Code a
 <img src="images/limits.webp" alt="An agent at work and what is left of a plan">
 <h3>See what they are doing</h3>
 Each agent's current step, the terminal tab it runs in, and what is left of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<img src="images/talk.webp" alt="Claude Code has finished: its answer in the notch, with a field for what to do next">
+<h3>Tell them what to do next</h3>
+Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, without the terminal coming forward.
+</td>
+<td valign="top">
+<img src="images/mic.webp" alt="The player during a call, with the microphone turned off">
+<h3>Off the air, and wide awake</h3>
+One button mutes the microphone for every app at once. The cup beside it keeps the Mac awake, with its lid closed too if you like, or by itself while your agents work.
 </td>
 </tr>
 <tr>
@@ -101,7 +113,12 @@ Open the gear on the timer and files page, right-click the open island → **Set
 - Nothing is approved without a click, and Claude Code's prompt in the terminal stays open too.
 - Antigravity waits for the card for up to 30 seconds, then asks by itself.
 - Codex runs the hooks only after you have trusted them with `/hooks`.
-- Cursor only tells what it is doing and when it finishes.
+- Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
+- An agent that stops without a word, as at its limit, is noticed within about a minute.
+- You can write back to Codex and opencode in any terminal. Claude Code, Qwen Code, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. For Qwen Code, Cursor and Antigravity, a half-written text in their field is cleared first.
+- **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
+
+With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The answer comes in its app.
 
 Any other command or script can use the same banners and questions:
 
@@ -109,6 +126,18 @@ Any other command or script can use the same banners and questions:
 notchisland run npm test
 notchisland ask "Deploy to production?" && ./deploy.sh
 ```
+
+</details>
+
+<details>
+<summary><b>Keep Awake and the microphone</b></summary>
+<br>
+
+The cup in the top left corner of the timer and files page has three steps: awake, awake with the lid closed, and off. With the lid closed the screen goes dark and the Mac locks as it is set to, while downloads, agents and music go on. No password and no charger are needed. At 10% without a charger, or if the Mac gets too hot, it sleeps as usual. Think twice before you put it in a bag like that.
+
+The microphone beside the cup is turned off for every app at once. Apps don't know about it: in a call the others hear nothing, but see no crossed-out microphone beside your name. Turned off during a call, it comes back on 20 seconds after it; otherwise it stays off until you press the button again. An iPhone used as the Mac's microphone can't be turned off this way.
+
+If Skerrio quits or crashes, a small helper undoes both.
 
 </details>
 
@@ -126,7 +155,7 @@ Calls ring in a banner under the notch, with buttons to answer and decline, whil
 <summary><b>Updates</b></summary>
 <br>
 
-New versions install themselves while you are away from the Mac, and never interrupt music, a timer, Keep Awake, shelved files or a working agent. **Settings → General** checks at once or turns this off. An update is installed only if it carries the same signature as the copy you have.
+New versions install themselves while you are away from the Mac, and never interrupt music, a timer, Keep Awake, a muted microphone, shelved files or a working agent. **Settings → General** checks at once or turns this off. An update is installed only if it carries the same signature as the copy you have.
 
 Versions older than 1.6 don't update themselves: run the install command again. Skerrio was called Notch Island before; copies of it become Skerrio by themselves and keep their settings and permissions.
 
@@ -140,9 +169,9 @@ Each one is optional, and **Settings → Permissions** shows what is allowed.
 
 | Permission | What it is for |
 | --- | --- |
-| **Automation** | Reading and controlling the current song in Spotify and Music, and opening the terminal tab an agent runs in. |
+| **Automation** | Reading and controlling the current song in Spotify and Music, opening the terminal tab an agent runs in, and typing what you write to it. |
 | **System audio recording** | Bars that move with the music. Nothing is recorded or saved. |
-| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, and showing messages and calls if you turn those on. |
+| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, and sending what you write to Grok Bot. |
 | **The folder of your screenshots** | Putting new ones on the shelf. Other files are left alone. |
 
 </details>
@@ -159,11 +188,12 @@ Each one is optional, and **Settings → Permissions** shows what is allowed.
 
 ## Privacy
 
-The app collects nothing about you. It goes online for four things:
+The app collects nothing about you. It goes online for five things:
 
 - lyrics for the current song, from [LRCLIB](https://lrclib.net);
 - the song's cover, from Spotify;
 - new versions, from GitHub, every 15 minutes;
-- with messages on, icons of apps that aren't on the Mac, from the App Store, which gets the app's name and nothing else.
+- with messages on, icons of apps that aren't on the Mac, from the App Store, which gets the app's name and nothing else;
+- with a webhook for Grok Bot set up, what you write to it, to Grok Bot's own server. The key stays in your Keychain.
 
-Messages are kept in memory only, until you have seen them. Questions from agents stay on your Mac. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac and isn't written to disk. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
