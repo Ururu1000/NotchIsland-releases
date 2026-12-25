@@ -25,7 +25,7 @@ curl -fsSL https://raw.githubusercontent.com/Ururu1000/NotchIsland-releases/main
 The script downloads the latest version, installs it in Applications and launches it. After that Skerrio updates itself.
 
 > [!NOTE]
-> Requires a MacBook with a notch (Apple silicon) and macOS 14.2 or later. The AirPods and Focus banners, messages and calls need macOS 26.
+> Requires a MacBook with a notch (Apple silicon) and macOS 14.2 or later. The AirPods and Focus banners, messages, calls, Grok Bot's answers and speaking instead of typing need macOS 26.
 
 ## What it does
 
@@ -58,12 +58,12 @@ Volume, brightness, charging, Low Power Mode, Focus, and AirPods with the charge
 <td valign="top">
 <img src="images/permission.webp" alt="Claude Code asks to run a command, with Deny and Allow buttons">
 <h3>Answer your agents</h3>
-Permission requests and questions from Claude Code, Codex, opencode, Qwen Code and Antigravity come to the notch. Pick an answer or type your own.
+Permission requests and questions from Claude Code, Codex, opencode, Qwen Code and Antigravity come to the notch. Pick an answer, or a picture, or say it in your own words.
 </td>
 <td valign="top">
 <img src="images/limits.webp" alt="An agent at work and what is left of a plan">
 <h3>See what they are doing</h3>
-Each agent's current step, the terminal tab it runs in, and what is left of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
+Each agent's current step, its Git branch, the terminal tab it runs in, how much context is left, and what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
 </td>
 </tr>
 <tr>
@@ -90,6 +90,18 @@ Messages surface beside the camera, and one-time codes are ready to copy. Off un
 Answer or decline from a banner under the notch. Off until you turn it on.
 </td>
 </tr>
+<tr>
+<td valign="top">
+<img src="images/meeting.webp" alt="The rest of the day in the notch, with a Join button for the next meeting">
+<h3>In time for the meeting</h3>
+A banner five minutes before and again at the start, with a button that joins on Google Meet, Zoom, Teams and others. Off until you turn it on.
+</td>
+<td valign="top">
+<img src="images/edit.webp" alt="The tools page while it is edited: a minus on every button, and those taken off wait below">
+<h3>Only what you use</h3>
+Right-click the open island and choose <b>Edit Tools…</b> to take off the buttons you don't need. They wait below until you want them back.
+</td>
+</tr>
 </table>
 
 There is also a game mode, in which the island hides and does nothing while you play. Skerrio fits the notch of every MacBook and every display scaling.
@@ -108,24 +120,38 @@ Open the gear on the timer and files page, right-click the open island → **Set
 <summary><b>Agents</b></summary>
 <br>
 
-**Settings → Agents** connects Claude Code and, once they are on the Mac, Antigravity, Codex, Cursor, opencode and Qwen Code. This adds hooks to the agent's own settings (for Claude Code `~/.claude/settings.json`, with a backup beside it) or, for opencode, a small plugin. The same switch removes them again.
+**Settings → Agents** connects Claude Code and, once they are on the Mac, Antigravity, Codex, Cursor, Grok Build, opencode and Qwen Code. This adds hooks to the agent's own settings (for Claude Code `~/.claude/settings.json`, with a backup beside it) or, for opencode, a small plugin. The same switch removes them again.
 
 - Nothing is approved without a click, and Claude Code's prompt in the terminal stays open too.
-- Antigravity waits for the card for up to 30 seconds, then asks by itself.
+- Antigravity gets a card only for what it really asks about. It waits for the card for up to 30 seconds, then asks by itself.
+- Grok Build, which `cursor-agent` now turns itself into, says when it needs a permission; you give it in its terminal.
 - Codex runs the hooks only after you have trusted them with `/hooks`.
 - Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
 - An agent that stops without a word, as at its limit, is noticed within about a minute.
-- You can write back to Codex and opencode in any terminal. Claude Code, Qwen Code, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. For Qwen Code, Cursor and Antigravity, a half-written text in their field is cleared first.
+- You can write back to Codex and opencode in any terminal. Claude Code, Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. For Qwen Code, Grok Build, Cursor and Antigravity, a half-written text in their field is cleared first.
 - **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
 
-With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The answer comes in its app.
+With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app.
+
+In every one of these fields you can also speak: hold the microphone at its end and let go when you are done. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
 
 Any other command or script can use the same banners and questions:
 
 ```sh
 notchisland run npm test
 notchisland ask "Deploy to production?" && ./deploy.sh
+notchisland ask "Which icon?" --picture a.png --picture b.png
 ```
+
+Connected agents are told that they can let you choose between pictures this way. **Settings → Agents → Choosing between pictures** turns that off.
+
+</details>
+
+<details>
+<summary><b>Meetings</b></summary>
+<br>
+
+**Settings → System → Meetings** is off at first. It reads the calendars that macOS already knows, and **Add Account** opens the place in macOS to add Google and others. **Join** opens only addresses of known services: Google Meet, Zoom, Teams, Webex, FaceTime, Slack, Telemost, Jitsi and Whereby.
 
 </details>
 
@@ -171,7 +197,9 @@ Each one is optional, and **Settings → Permissions** shows what is allowed.
 | --- | --- |
 | **Automation** | Reading and controlling the current song in Spotify and Music, opening the terminal tab an agent runs in, and typing what you write to it. |
 | **System audio recording** | Bars that move with the music. Nothing is recorded or saved. |
-| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, and sending what you write to Grok Bot. |
+| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, sending what you write to Grok Bot, and showing the beginning of its answer. |
+| **Microphone** | Speaking instead of typing. It listens only from the press of the button until you are done, and the sound isn't saved or sent. |
+| **Calendar** | Today's and tomorrow's meetings, if you turn them on. They are only read. |
 | **The folder of your screenshots** | Putting new ones on the shelf. Other files are left alone. |
 
 </details>
@@ -188,12 +216,13 @@ Each one is optional, and **Settings → Permissions** shows what is allowed.
 
 ## Privacy
 
-The app collects nothing about you. It goes online for five things:
+The app collects nothing about you. It goes online only for these things:
 
 - lyrics for the current song, from [LRCLIB](https://lrclib.net);
 - the song's cover, from Spotify;
 - new versions, from GitHub, every 15 minutes;
 - with messages on, icons of apps that aren't on the Mac, from the App Store, which gets the app's name and nothing else;
-- with a webhook for Grok Bot set up, what you write to it, to Grok Bot's own server. The key stays in your Keychain.
+- with a webhook for Grok Bot set up, what you write to it, to Grok Bot's own server. The key stays in your Keychain;
+- if you speak in a language your Mac can't recognize yet, macOS gets it from Apple.
 
-Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac and isn't written to disk. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac and isn't written to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the beginning of the answer; that is kept in memory only, too. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
