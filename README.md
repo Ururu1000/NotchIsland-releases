@@ -4,13 +4,15 @@
 
 # Skerrio
 
-**Music, timers, files and coding agents in the notch of your MacBook.**
+### Your coding agents, in the notch of your MacBook
+
+See what Claude Code, Codex, Cursor and four more are doing, answer them, and hand the work on when a limit runs out.<br>Music, files, timers and calls live there, too.
 
 [Try it in the browser](https://skerrio.pages.dev) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/NotchIsland-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
 
 <br>
 
-<img src="images/island.webp" width="100%" alt="The notch opens into a music player, then shows synced lyrics, a file shelf and the state of coding agents, and closes again.">
+<img src="images/agents.webp" width="100%" alt="Two agents work beside the notch. Claude Code asks to push a branch and gets a yes, says what it has done, takes the next task, runs out of its limit, and Codex goes on with it.">
 
 </div>
 
@@ -27,7 +29,64 @@ The script downloads the latest version, installs it in Applications and launche
 > [!NOTE]
 > Requires a MacBook with a notch (Apple silicon) and macOS 14.2 or later. The AirPods and Focus banners, messages, calls, Grok Bot's answers and speaking instead of typing need macOS 26.
 
-## What it does
+## For your agents
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/permission.webp" alt="Claude Code asks to run a command, with Deny and Allow buttons">
+<h3>It asks, you answer</h3>
+Permission requests and questions come to the notch with the exact command or diff. Pick an answer, or a picture, or say it in your own words. Nothing is approved without a click.
+</td>
+<td width="50%" valign="top">
+<img src="images/talk.webp" alt="Claude Code has finished: its answer in the notch, with a field for what to do next">
+<h3>It finishes, you go on</h3>
+Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, in its terminal or its app.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/hand.webp" alt="Claude Code has reached its limit: the task in words, ready to go to Codex">
+<h3>It runs out, another takes over</h3>
+Hand the task to another agent, with what was asked, what is left and which files changed. You read and edit it first. Once the limit is back, the island offers to hand it back.
+</td>
+<td width="50%" valign="top">
+<img src="images/limits.webp" alt="An agent at work and what is left of a plan">
+<h3>All of them at a glance</h3>
+Each agent's current step, its Git branch, how much context is left, and what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/pick.webp" alt="Claude Code asks which of three icons fits best: moon, waves or lighthouse">
+<h3>It shows, you point</h3>
+An agent can ask with two to four pictures instead of words: icons, designs, screenshots. Click one, or say what to change.
+</td>
+<td width="50%" valign="top">
+<img src="images/auto.webp" alt="Claude Code was blocked by auto mode, and the field holds the words that allow the command">
+<h3>It is blocked, you decide</h3>
+When Claude Code stops because its auto mode refused a command, the card shows which one, with words that allow it already in the field. Nothing goes out until you send them, and auto mode has the last word.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/lid.webp" alt="Two agents at work late in the evening, and the cup with its lid on">
+<h3>You close the lid, they go on</h3>
+The Mac stays awake until your agents are done, then falls asleep by itself. Off until you turn it on.
+</td>
+<td width="50%" valign="top">
+<img src="images/voice.webp" alt="An answer to Claude Code that is being spoken">
+<h3>You talk, it types</h3>
+Hold the microphone in the field and speak. The Mac itself turns it into text. Needs macOS 26.
+</td>
+</tr>
+</table>
+
+Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and **Qwen Code**, each as far as it lets others in: [what works with which](#good-to-know). Any script can use the same banners with `notchisland run npm test`.
+
+## And for the rest of the day
+
+<img src="images/island.webp" width="100%" alt="The notch opens into a music player, then shows synced lyrics, a file shelf and the state of coding agents, and closes again.">
 
 <table>
 <tr>
@@ -43,81 +102,49 @@ Synced lyrics from LRCLIB light up as they are sung. Click a line to jump to it.
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="images/files.webp" alt="The file shelf in the notch">
 <h3>A pocket for files</h3>
 Drag files in, change apps, drag them out or send them with AirDrop. New screenshots land here by themselves. A timer and the last 100 copies, with a search, are one click away.
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="images/airpods.webp" alt="AirPods connected, with the charge of each bud and the case">
 <h3>Quiet answers from macOS</h3>
 Volume, brightness, charging, Low Power Mode, Focus, and AirPods with the charge of each bud and the case.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<img src="images/permission.webp" alt="Claude Code asks to run a command, with Deny and Allow buttons">
-<h3>Answer your agents</h3>
-Permission requests and questions from Claude Code, Codex, opencode, Qwen Code and Antigravity come to the notch. Pick an answer, or a picture, or say it in your own words.
-</td>
-<td valign="top">
-<img src="images/limits.webp" alt="An agent at work and what is left of a plan">
-<h3>See what they are doing</h3>
-Each agent's current step, its Git branch, the terminal tab it runs in, how much context is left, and what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
-</td>
-</tr>
-<tr>
-<td valign="top">
-<img src="images/talk.webp" alt="Claude Code has finished: its answer in the notch, with a field for what to do next">
-<h3>Tell them what to do next</h3>
-Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, in its terminal or its app. When a limit runs out, hand the task over to another agent.
-</td>
-<td valign="top">
-<img src="images/mic.webp" alt="The player during a call, with the microphone turned off">
-<h3>Off the air, and wide awake</h3>
-One button mutes the microphone for every app at once. The cup beside it keeps the Mac awake, with its lid closed too if you like, or by itself while your agents work.
-</td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="images/code.webp" alt="A one-time code, blurred, with a Copy button">
 <h3>Messages and codes</h3>
 Messages surface beside the camera, and one-time codes are ready to copy. Off until you turn them on.
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="images/call.webp" alt="An incoming call with buttons to decline and answer">
 <h3>Incoming calls</h3>
 Answer or decline from a banner under the notch. Off until you turn it on.
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <img src="images/meeting.webp" alt="The rest of the day in the notch, with a Join button for the next meeting">
 <h3>In time for the meeting</h3>
 A banner five minutes before and again at the start, with a button that joins on Google Meet, Zoom, Teams and others. Off until you turn it on.
 </td>
-<td valign="top">
-<img src="images/edit.webp" alt="The tools page while it is edited: a minus on every button, and those taken off wait below">
-<h3>Only what you use</h3>
-Right-click the open island and choose <b>Edit Tools…</b> to take off the buttons you don't need. They wait below until you want them back.
+<td width="50%" valign="top">
+<img src="images/mic.webp" alt="The player during a call, with the microphone turned off">
+<h3>Off the air, and wide awake</h3>
+One button mutes the microphone for every app at once. The cup beside it keeps the Mac awake, with its lid closed too if you like, or by itself while your agents work.
 </td>
 </tr>
 </table>
 
-There is also a game mode, in which the island hides and does nothing while you play, and a switch that keeps everything but news out of sight in full screen. Skerrio fits the notch of every MacBook and every display scaling.
+Right-click the open island and choose **Edit Tools…** to take off the buttons you don't need. There is also a game mode, in which the island hides and does nothing while you play, and a switch that keeps everything but news out of sight in full screen. Skerrio fits the notch of every MacBook and every display scaling.
 
 ## Good to know
 
 <details>
-<summary><b>Settings</b></summary>
-<br>
-
-Open the gear on the timer and files page, right-click the open island → **Settings…**, or open the app once more while it runs. The first launch starts with a short welcome that asks for each permission next to its reason.
-
-</details>
-
-<details>
-<summary><b>Agents</b></summary>
+<summary><b>Agents: what works with which</b></summary>
 <br>
 
 **Settings → Agents** connects Claude Code and, once they are on the Mac, Antigravity, Codex, Cursor, Grok Build, opencode and Qwen Code. This adds hooks to the agent's own settings (for Claude Code `~/.claude/settings.json`, with a backup beside it). Claude Code and opencode also get a small plugin that takes what you write, and Antigravity's app a small helper for the same. The same switch removes them again.
@@ -147,6 +174,14 @@ notchisland ask "Which icon?" --picture a.png --picture b.png
 ```
 
 Connected agents are told that they can let you choose between pictures this way. **Settings → Agents → Limits and More → Choosing between pictures** turns that off.
+
+</details>
+
+<details>
+<summary><b>Settings</b></summary>
+<br>
+
+Open the gear on the timer and files page, right-click the open island → **Settings…**, or open the app once more while it runs. The first launch starts with a short welcome that asks for each permission next to its reason.
 
 </details>
 
