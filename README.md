@@ -46,7 +46,7 @@ Synced lyrics from LRCLIB light up as they are sung. Click a line to jump to it.
 <td valign="top">
 <img src="images/files.webp" alt="The file shelf in the notch">
 <h3>A pocket for files</h3>
-Drag files in, change apps, drag them out or send them with AirDrop. New screenshots land here by themselves. Clipboard history and a timer are one click away.
+Drag files in, change apps, drag them out or send them with AirDrop. New screenshots land here by themselves. A timer and the last 100 copies, with a search, are one click away.
 </td>
 <td valign="top">
 <img src="images/airpods.webp" alt="AirPods connected, with the charge of each bud and the case">
@@ -70,7 +70,7 @@ Each agent's current step, its Git branch, the terminal tab it runs in, how much
 <td valign="top">
 <img src="images/talk.webp" alt="Claude Code has finished: its answer in the notch, with a field for what to do next">
 <h3>Tell them what to do next</h3>
-Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, without the terminal coming forward.
+Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, in its terminal or its app. When a limit runs out, hand the task over to another agent.
 </td>
 <td valign="top">
 <img src="images/mic.webp" alt="The player during a call, with the microphone turned off">
@@ -104,7 +104,7 @@ Right-click the open island and choose <b>Edit Tools…</b> to take off the butt
 </tr>
 </table>
 
-There is also a game mode, in which the island hides and does nothing while you play. Skerrio fits the notch of every MacBook and every display scaling.
+There is also a game mode, in which the island hides and does nothing while you play, and a switch that keeps everything but news out of sight in full screen. Skerrio fits the notch of every MacBook and every display scaling.
 
 ## Good to know
 
@@ -120,18 +120,21 @@ Open the gear on the timer and files page, right-click the open island → **Set
 <summary><b>Agents</b></summary>
 <br>
 
-**Settings → Agents** connects Claude Code and, once they are on the Mac, Antigravity, Codex, Cursor, Grok Build, opencode and Qwen Code. This adds hooks to the agent's own settings (for Claude Code `~/.claude/settings.json`, with a backup beside it) or, for opencode, a small plugin. The same switch removes them again.
+**Settings → Agents** connects Claude Code and, once they are on the Mac, Antigravity, Codex, Cursor, Grok Build, opencode and Qwen Code. This adds hooks to the agent's own settings (for Claude Code `~/.claude/settings.json`, with a backup beside it). Claude Code and opencode also get a small plugin that takes what you write, and Antigravity's app a small helper for the same. The same switch removes them again.
 
 - Nothing is approved without a click, and Claude Code's prompt in the terminal stays open too.
 - Antigravity gets a card only for what it really asks about. It waits for the card for up to 30 seconds, then asks by itself.
 - Grok Build, which `cursor-agent` now turns itself into, says when it needs a permission; you give it in its terminal.
-- Codex runs the hooks only after you have trusted them with `/hooks`.
+- Codex runs the hooks only after you have trusted them, with `/hooks` or in its app under **Settings → Hooks**.
 - Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
 - An agent that stops without a word, as at its limit, is noticed within about a minute.
-- You can write back to Codex and opencode in any terminal. Claude Code, Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. For Qwen Code, Grok Build, Cursor and Antigravity, a half-written text in their field is cleared first.
+- You can write back to Claude Code, Codex and opencode in any terminal, and to Claude Code, Codex, Cursor and Antigravity in their own apps. Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. A half-written text in their field is cleared first.
+- Antigravity's app takes texts from version 2.42 on, once you have switched on **Skerrio** there under **Automations**. It keeps a note of each under `~/.gemini`, beside the conversation. Cursor's app takes one for up to an hour after a turn, or for some twelve seconds if another program has a hook there, too.
+- **Hand over** passes a task on to another agent. You see and edit the whole text first, and it goes to that agent, and so to the company behind it, only when you press **Continue**.
+- When Claude Code's auto mode has blocked a step, the card shows it with the words that allow it. Nothing goes out until you send them.
 - **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
 
-With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app.
+With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app. For whole answers, **Settings → Agents → Limits and More → Whole answers** sets up a connector, if your account lets Grok Bot run one on this computer. It can only show a text.
 
 In every one of these fields you can also speak: hold the microphone at its end and let go when you are done. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
 
@@ -143,7 +146,7 @@ notchisland ask "Deploy to production?" && ./deploy.sh
 notchisland ask "Which icon?" --picture a.png --picture b.png
 ```
 
-Connected agents are told that they can let you choose between pictures this way. **Settings → Agents → Choosing between pictures** turns that off.
+Connected agents are told that they can let you choose between pictures this way. **Settings → Agents → Limits and More → Choosing between pictures** turns that off.
 
 </details>
 
@@ -151,7 +154,7 @@ Connected agents are told that they can let you choose between pictures this way
 <summary><b>Meetings</b></summary>
 <br>
 
-**Settings → System → Meetings** is off at first. It reads the calendars that macOS already knows, and **Add Account** opens the place in macOS to add Google and others. **Join** opens only addresses of known services: Google Meet, Zoom, Teams, Webex, FaceTime, Slack, Telemost, Jitsi and Whereby.
+**Settings → Notifications → Meetings** is off at first. It reads the calendars that macOS already knows, and **Add Account** opens the place in macOS to add Google and others. **Join** opens only addresses of known services: Google Meet, Zoom, Teams, Webex, FaceTime, Slack, Telemost, Jitsi and Whereby.
 
 </details>
 
@@ -171,7 +174,7 @@ If Skerrio quits or crashes, a small helper undoes both.
 <summary><b>Messages and calls</b></summary>
 <br>
 
-**Settings → Messages** has a switch for each, both off at first. Messages then surface beside the camera instead of the corner of the screen; hover to read them, click to open the chat. Each app gets its own switch after its first notification. A message with a one-time code gets a banner with **Copy**, and the code stays blurred until the pointer rests on it. Everything still goes to Notification Center, and Do Not Disturb keeps working.
+**Settings → Notifications** has a switch for each, both off at first. Messages then surface beside the camera instead of the corner of the screen; hover to read them, click to open the chat. Each app gets its own switch after its first notification. A message with a one-time code gets a banner with **Copy**, and the code stays blurred until the pointer rests on it. Everything still goes to Notification Center, and Do Not Disturb keeps working.
 
 Calls ring in a banner under the notch, with buttons to answer and decline, while the original window is kept out of sight. This hasn't been tried with every app, so test it before you rely on it. macOS has no official way for either, so an update of macOS may break them.
 
@@ -191,7 +194,7 @@ Versions older than 1.6 don't update themselves: run the install command again. 
 <summary><b>Permissions</b></summary>
 <br>
 
-Each one is optional, and **Settings → Permissions** shows what is allowed.
+Each one is optional, and **Settings → General → Permissions** shows what is allowed.
 
 | Permission | What it is for |
 | --- | --- |
@@ -225,4 +228,4 @@ The app collects nothing about you. It goes online only for these things:
 - with a webhook for Grok Bot set up, what you write to it, to Grok Bot's own server. The key stays in your Keychain;
 - if you speak in a language your Mac can't recognize yet, macOS gets it from Apple.
 
-Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac and isn't written to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the beginning of the answer; that is kept in memory only, too. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac, and Skerrio doesn't write it to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the answer; that is kept in memory only, too. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
