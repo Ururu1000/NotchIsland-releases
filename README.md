@@ -8,7 +8,7 @@
 
 See what Claude Code, Codex, Cursor and four more are doing, answer them, and hand the work on when a limit runs out.<br>Music, files, timers and calls live there, too.
 
-[Try it in the browser](https://skerrio.pages.dev) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/NotchIsland-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
+[Try it in the browser](https://skerrio.app) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/NotchIsland-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
 
 <br>
 
