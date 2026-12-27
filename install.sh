@@ -3,7 +3,7 @@
 #   curl -fsSL https://raw.githubusercontent.com/Ururu1000/Skerrio-releases/main/install.sh | bash
 set -euo pipefail
 
-URL="https://github.com/Ururu1000/Skerrio-releases/releases/latest/download"
+URL="https://github.com/Ururu1000/Skerrio-releases/releases/latest/download/Skerrio.zip"
 
 fail() { echo "Skerrio: $1" >&2; exit 1; }
 
@@ -19,8 +19,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 echo "Downloading Skerrio…"
-curl -fsSIL "$URL/Skerrio.zip" -o /dev/null 2>/dev/null && FILE=Skerrio.zip || FILE=NotchIsland.zip
-curl -fL --progress-bar "$URL/$FILE" -o "$TMP/Skerrio.zip" || fail "the download failed."
+curl -fL --progress-bar "$URL" -o "$TMP/Skerrio.zip" || fail "the download failed."
 ditto -x -k "$TMP/Skerrio.zip" "$TMP" || fail "the archive is damaged."
 [[ -d "$TMP/NotchIsland.app" ]] || fail "the app is missing from the archive."
 codesign --verify --strict --deep "$TMP/NotchIsland.app" || fail "the app's signature didn't pass the check."
