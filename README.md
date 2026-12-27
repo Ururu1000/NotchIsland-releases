@@ -8,7 +8,7 @@
 
 See what Claude Code, Codex, Cursor and four more are doing, answer them, and hand the work on when a limit runs out.<br>Music, files, timers and calls live there, too.
 
-[Try it in the browser](https://skerrio.app) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/NotchIsland-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
+[Try it in the browser](https://skerrio.app) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/Skerrio-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
 
 <br>
 
@@ -21,7 +21,7 @@ See what Claude Code, Codex, Cursor and four more are doing, answer them, and ha
 Open Terminal and run:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Ururu1000/NotchIsland-releases/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Ururu1000/Skerrio-releases/main/install.sh | bash
 ```
 
 The script downloads the latest version, installs it in Applications and launches it. After that Skerrio updates itself.
@@ -221,7 +221,7 @@ Calls ring in a banner under the notch, with buttons to answer and decline, whil
 
 New versions install themselves while you are away from the Mac, and never interrupt music, a timer, Keep Awake, a muted microphone, shelved files or a working agent. **Settings → General** checks at once or turns this off. An update is installed only if it carries the same signature as the copy you have.
 
-Versions older than 1.6 don't update themselves: run the install command again. Skerrio was called Notch Island before; copies of it become Skerrio by themselves and keep their settings and permissions.
+Versions older than 1.11 don’t find updates any more: run the install command again. It keeps your settings and permissions.
 
 </details>
 
@@ -248,7 +248,7 @@ Each one is optional, and **Settings → General → Permissions** shows what is
 
 1. If you connected an agent, disconnect it in **Settings → Agents**, and turn off **Open at login**.
 2. Quit the app: right-click the island → **Quit Skerrio**.
-3. Delete **Skerrio** from Applications. The file itself is still called `NotchIsland.app`.
+3. Delete **Skerrio** from Applications.
 
 </details>
 
