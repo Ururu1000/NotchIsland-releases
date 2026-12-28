@@ -77,12 +77,12 @@ The Mac stays awake until your agents are done, then falls asleep by itself. Off
 <td width="50%" valign="top">
 <img src="images/voice.webp" alt="An answer to Claude Code that is being spoken">
 <h3>You talk, it types</h3>
-Hold the microphone in the field and speak. The Mac itself turns it into text. Needs macOS 26.
+Click the microphone in the field and speak. The Mac itself turns it into text. Needs macOS 26.
 </td>
 </tr>
 </table>
 
-Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and **Qwen Code**, each as far as it lets others in: [what works with which](#good-to-know). Any script can use the same banners with `notchisland run npm test`.
+Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and **Qwen Code**, each as far as it lets others in: [what works with which](#good-to-know). Any script can use the same banners with `skerrio run npm test`.
 
 ## And for the rest of the day
 
@@ -152,7 +152,8 @@ Right-click the open island and choose **Edit Tools…** to take off the buttons
 - Nothing is approved without a click, and Claude Code's prompt in the terminal stays open too.
 - Antigravity gets a card only for what it really asks about. It waits for the card for up to 30 seconds, then asks by itself.
 - Grok Build, which `cursor-agent` now turns itself into, says when it needs a permission; you give it in its terminal.
-- Codex runs the hooks only after you have trusted them, with `/hooks` or in its app under **Settings → Hooks**.
+- Codex runs the hooks only after you have trusted them. Skerrio says so and opens Codex where it asks; its own app has them under **Settings → Hooks**.
+- **⌥⇧Space** opens the Agents page from any app, and typing on closes it. **Settings → Agents → Shortcut** changes the keys or turns it off.
 - Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
 - An agent that stops without a word, as at its limit, is noticed within about a minute.
 - You can write back to Claude Code, Codex and opencode in any terminal, and to Claude Code, Codex, Cursor and Antigravity in their own apps. Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. A half-written text in their field is cleared first.
@@ -163,14 +164,20 @@ Right-click the open island and choose **Edit Tools…** to take off the buttons
 
 With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app. For whole answers, **Settings → Agents → Limits and More → Whole answers** sets up a connector, if your account lets Grok Bot run one on this computer. It can only show a text.
 
-In every one of these fields you can also speak: hold the microphone at its end and let go when you are done. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
+In every one of these fields you can also speak: hold the microphone at its end and let go when you are done, or click it once and just speak. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
 
-Any other command or script can use the same banners and questions:
+Any other command or script can use the same banners and questions. Skerrio comes with a command for it. Let your shell know where it is, once:
 
 ```sh
-notchisland run npm test
-notchisland ask "Deploy to production?" && ./deploy.sh
-notchisland ask "Which icon?" --picture a.png --picture b.png
+echo 'export PATH="$HOME/Library/Application Support/Skerrio:$PATH"' >> ~/.zshrc
+```
+
+From the next terminal window on:
+
+```sh
+skerrio run npm test
+skerrio ask "Deploy to production?" && ./deploy.sh
+skerrio ask "Which icon?" --picture a.png --picture b.png
 ```
 
 Connected agents are told that they can let you choose between pictures this way. **Settings → Agents → Limits and More → Choosing between pictures** turns that off.
