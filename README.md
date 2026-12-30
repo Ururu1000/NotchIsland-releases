@@ -39,16 +39,16 @@ The script downloads the latest version, installs it in Applications and launche
 Permission requests and questions come to the notch with the exact command or diff. Pick an answer, or a picture, or say it in your own words. Nothing is approved without a click.
 </td>
 <td width="50%" valign="top">
-<img src="images/talk.webp" alt="Claude Code has finished: its answer in the notch, with a field for what to do next">
+<img src="images/question.webp" alt="Claude Code has finished: 143 tests passed, 3 files changed, and it asks whether to push the branch, with a field for an answer and a Yes below it">
 <h3>It finishes, you go on</h3>
-Point at the banner to read all of what your agent said, and write back right there. Your text goes straight to the agent, in its terminal or its app.
+The banner says how the tests went and what your agent asks. One press says yes, or write back right there. Your text goes straight to the agent, in its terminal or its app.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/hand.webp" alt="Claude Code has reached its limit: the task in words, ready to go to Codex">
 <h3>It runs out, another takes over</h3>
-Hand the task to another agent, with what was asked, what is left and which files changed. You read and edit it first. Once the limit is back, the island offers to hand it back.
+Hand the task to another agent, with what was asked, what is left, which files changed and how the last tests went. You read and edit it first. Once the limit is back, the island offers to hand it back.
 </td>
 <td width="50%" valign="top">
 <img src="images/limits.webp" alt="An agent at work and what is left of a plan">
@@ -155,10 +155,11 @@ Right-click the open island and choose **Edit Tools…** to take off the buttons
 - Codex runs the hooks only after you have trusted them. Skerrio says so and opens Codex where it asks; its own app has them under **Settings → Hooks**.
 - **⌥⇧Space** opens the Agents page from any app, and typing on closes it. **Settings → Agents → Shortcut** changes the keys or turns it off.
 - Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
+- **Yes** appears when an agent's answer ends with a question that one word can settle, and never on the banner itself. How the tests went and how many files were changed is shown for agents that keep a record of their conversation, and only where that record is clear.
 - An agent that stops without a word, as at its limit, is noticed within about a minute.
 - You can write back to Claude Code, Codex and opencode in any terminal, and to Claude Code, Codex, Cursor and Antigravity in their own apps. Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. A half-written text in their field is cleared first.
 - Antigravity's app takes texts from version 2.42 on, once you have switched on **Skerrio** there under **Automations**. It keeps a note of each under `~/.gemini`, beside the conversation. Cursor's app takes one for up to an hour after a turn, or for some twelve seconds if another program has a hook there, too.
-- **Hand over** passes a task on to another agent. You see and edit the whole text first, and it goes to that agent, and so to the company behind it, only when you press **Continue**.
+- **Hand over** passes a task on to another agent. You see and edit the whole text first, and it goes to that agent, and so to the company behind it, only when you press **Continue**. What looks like a key or a password is left out.
 - When Claude Code's auto mode has blocked a step, the card shows it with the words that allow it. Nothing goes out until you send them.
 - **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
 
