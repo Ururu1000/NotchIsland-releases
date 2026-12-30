@@ -12,7 +12,7 @@ See what Claude Code, Codex, Cursor and four more are doing, answer them, and ha
 
 <br>
 
-<img src="images/agents.webp" width="100%" alt="Two agents work beside the notch. Claude Code asks to push a branch and gets a yes, says what it has done, takes the next task, runs out of its limit, and Codex goes on with it.">
+<img src="images/agents.webp" width="100%" alt="Claude Code fixes a bug and asks in the notch whether to add a test. One press says yes. Then its limit is reached, Continue hands the task to Codex, and Codex finishes it.">
 
 </div>
 
