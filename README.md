@@ -144,6 +144,14 @@ Right-click the open island and choose **Edit Tools…** to take off the buttons
 ## Good to know
 
 <details>
+<summary><b>Is it free?</b></summary>
+<br>
+
+Yes, with no ads and no account. If it helps you, buy it a coffee: https://ko-fi.com/ururu1000
+
+</details>
+
+<details>
 <summary><b>Agents: what works with which</b></summary>
 <br>
 
@@ -272,3 +280,5 @@ The app collects nothing about you. It goes online only for these things:
 - if you speak in a language your Mac can't recognize yet, macOS gets it from Apple.
 
 Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac, and Skerrio doesn't write it to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the answer; that is kept in memory only, too. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+
+Support is voluntary and goes through Ko-fi, which has its own privacy policy. The app sends nothing there.
