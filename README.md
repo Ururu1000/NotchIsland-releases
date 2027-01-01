@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/icon.svg" width="88" alt="">
+<img src="images/icon.png" width="112" alt="">
 
 # Skerrio
 
