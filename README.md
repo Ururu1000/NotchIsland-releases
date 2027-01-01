@@ -6,7 +6,7 @@
 
 ### Your coding agents, in the notch of your MacBook
 
-See what Claude Code, Codex, Cursor and four more are doing, answer them, and hand the work on when a limit runs out.<br>Music, files, timers and calls live there, too.
+When one reaches its limit, hand the task to another, with what was asked, done and left to do.<br>See what Claude Code, Codex, Cursor and four more are at, and answer them right there.<br>Music, files, timers and calls live there, too.
 
 [Try it in the browser](https://skerrio.app) &nbsp;·&nbsp; [What's new](https://github.com/Ururu1000/Skerrio-releases/releases/latest) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Privacy](#privacy)
 
@@ -24,7 +24,9 @@ Open Terminal and run:
 curl -fsSL https://raw.githubusercontent.com/Ururu1000/Skerrio-releases/main/install.sh | bash
 ```
 
-The script downloads the latest version, installs it in Applications and launches it. After that Skerrio updates itself.
+[The script](install.sh) is short, so read it first if you like. It downloads the latest version from this page, checks that the app is whole, puts it in Applications and opens it. It never asks for your password. After that Skerrio updates itself.
+
+**Skerrio isn't notarized by Apple.** That takes a paid developer account, which it doesn't have yet. So Apple hasn't checked it, and the script clears any mark that would make macOS stop it.
 
 > [!NOTE]
 > Requires a MacBook with a notch (Apple silicon) and macOS 14.2 or later. The AirPods and Focus banners, messages, calls, Grok Bot's answers and speaking instead of typing need macOS 26.
@@ -34,26 +36,26 @@ The script downloads the latest version, installs it in Applications and launche
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/permission.webp" alt="Claude Code asks to run a command, with Deny and Allow buttons">
-<h3>It asks, you answer</h3>
-Permission requests and questions come to the notch with the exact command or diff. Pick an answer, or a picture, or say it in your own words. Nothing is approved without a click.
-</td>
-<td width="50%" valign="top">
-<img src="images/question.webp" alt="Claude Code has finished: 143 tests passed, 3 files changed, and it asks whether to push the branch, with a field for an answer and a Yes below it">
-<h3>It finishes, you go on</h3>
-The banner says how the tests went and what your agent asks. One press says yes, or write back right there. Your text goes straight to the agent, in its terminal or its app.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <img src="images/hand.webp" alt="Claude Code has reached its limit: the task in words, ready to go to Codex">
 <h3>It runs out, another takes over</h3>
 Hand the task to another agent, with what was asked, what is left, which files changed and how the last tests went. You read and edit it first. Once the limit is back, the island offers to hand it back.
 </td>
 <td width="50%" valign="top">
-<img src="images/limits.webp" alt="An agent at work and what is left of a plan">
+<img src="images/permission.webp" alt="Claude Code asks to edit a file: two lines go, in red, and three come, in green, with Deny and Allow below">
+<h3>It asks, you answer</h3>
+Permission requests and questions come to the notch with the exact command, or the edit line by line: what goes, what comes, what stays. Pick an answer, or say it in your own words. Nothing is approved without a click.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/question.webp" alt="Claude Code has finished: 143 tests passed, 3 files changed, and it asks whether to push the branch, with a field for an answer and a Yes below it">
+<h3>It finishes, you go on</h3>
+The banner says how the tests went and what your agent asks. One press says yes, or write back right there. Your text goes straight to the agent, in its terminal or its app.
+</td>
+<td width="50%" valign="top">
+<img src="images/limits.webp" alt="Claude Code at work, large, with Codex and Antigravity small beside it, and below them what is left of two plans">
 <h3>All of them at a glance</h3>
-Each agent's current step, its Git branch, how much context is left, and what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
+One agent stands large, with its current step and Git branch: the one that waits for you, or else the one longest at work. Below is what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
 </td>
 </tr>
 <tr>
@@ -165,9 +167,11 @@ Yes, with no ads and no account. If it helps you, buy it a coffee: https://ko-fi
 - Cursor only tells what it is doing and when it finishes. When `cursor-agent` stands in front of a permission prompt, a banner says **Cursor needs you** after about half a minute.
 - **Yes** appears when an agent's answer ends with a question that one word can settle, and never on the banner itself. How the tests went and how many files were changed is shown for agents that keep a record of their conversation, and only where that record is clear.
 - An agent that stops without a word, as at its limit, is noticed within about a minute.
-- You can write back to Claude Code, Codex and opencode in any terminal, and to Claude Code, Codex, Cursor and Antigravity in their own apps. Qwen Code, Grok Build, `cursor-agent` and `agy` need Ghostty: there the text is typed, and only while the agent is done and has its tab's keyboard, so it never ends up in a shell. A half-written text in their field is cleared first.
+- You can write back to Claude Code, Codex and opencode in any terminal, and to Claude Code, Codex, Cursor and Antigravity in their own apps.
+- To Qwen Code, Grok Build, `cursor-agent` and `agy` the island types. That works in **Ghostty**, **Terminal**, **iTerm2**, **cmux**, **WezTerm**, **kitty**, **tmux** and **Zellij**, and only while the agent is done and has its tab's keyboard, so the text never ends up in a shell. A half-written text in their field is cleared first. In other terminals, such as Warp or the one in VS Code, and for `cursor-agent` in Terminal, the button copies your text and brings the terminal forward, and you paste it.
+- kitty lets other programs type only if you allow it: add `allow_remote_control socket-only` and `listen_on unix:/tmp/kitty` to `~/.config/kitty/kitty.conf` and start kitty anew.
 - Antigravity's app takes texts from version 2.42 on, once you have switched on **Skerrio** there under **Automations**. It keeps a note of each under `~/.gemini`, beside the conversation. Cursor's app takes one for up to an hour after a turn, or for some twelve seconds if another program has a hook there, too.
-- **Hand over** passes a task on to another agent. You see and edit the whole text first, and it goes to that agent, and so to the company behind it, only when you press **Continue**. What looks like a key or a password is left out.
+- **Hand over** passes a task on to another agent, in a new tab of your terminal or in a conversation that is already open. You see and edit the whole text first, and it goes to that agent, and so to the company behind it, only when you press **Continue**. What looks like a key or a password is left out.
 - When Claude Code's auto mode has blocked a step, the card shows it with the words that allow it. Nothing goes out until you send them.
 - **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
 
@@ -249,7 +253,7 @@ Each one is optional, and **Settings → General → Permissions** shows what is
 
 | Permission | What it is for |
 | --- | --- |
-| **Automation** | Reading and controlling the current song in Spotify and Music, opening the terminal tab an agent runs in, and typing what you write to it. |
+| **Automation** | Reading and controlling the current song in Spotify and Music, opening the tab an agent runs in, and typing what you write to it, in Ghostty, Terminal, iTerm2 and cmux. macOS asks for each app. |
 | **System audio recording** | Bars that move with the music. Nothing is recorded or saved. |
 | **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, sending what you write to Grok Bot, and showing the beginning of its answer. |
 | **Microphone** | Speaking instead of typing. It listens only from the press of the button until you are done, and the sound isn't saved or sent. |
