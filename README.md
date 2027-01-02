@@ -72,9 +72,9 @@ When Claude Code stops because its auto mode refused a command, the card shows w
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="images/lid.webp" alt="Two agents at work late in the evening, and the cup with its lid on">
+<img src="images/lid.webp" alt="Two agents at work late in the evening, and a small crab in the cup above them">
 <h3>Work with the lid closed</h3>
-The Mac stays awake until your agents are done, then falls asleep by itself. Off until you turn it on.
+The Mac stays awake until your agents are done, then falls asleep by itself. Meanwhile a mascot sits in the cup. Off until you turn it on.
 </td>
 <td width="50%" valign="top">
 <img src="images/voice.webp" alt="An answer to Claude Code that is being spoken">
@@ -238,7 +238,7 @@ Open the gear on the timer and files page, right-click the open island → **Set
 <summary><b>Keep Awake and the microphone</b></summary>
 <br>
 
-The cup in the top left corner of the timer and files page has three steps: awake, awake with the lid closed, and off. With the lid closed the screen goes dark and the Mac locks as it is set to, while downloads, agents and music go on. No password and no charger are needed. At 10% without a charger, or if the Mac gets too hot, it sleeps as usual. Think twice before you put it in a bag like that.
+The cup in the top left corner of the timer and files page has three steps: awake, awake with the lid closed, and off. A mascot in it means that only your agents keep the Mac awake, until they are done; press the cup once to keep it awake after them, and again to turn it off. With the lid closed the screen goes dark and the Mac locks as it is set to, while downloads, agents and music go on. No password and no charger are needed. At 10% without a charger, or if the Mac gets too hot, it sleeps as usual. Think twice before you put it in a bag like that.
 
 The microphone beside the cup is turned off for every app at once. Apps don't know about it: in a call the others hear nothing, but see no crossed-out microphone beside your name. Turned off during a call, it comes back on 20 seconds after it; otherwise it stays off until you press the button again. An iPhone used as the Mac's microphone can't be turned off this way.
 
