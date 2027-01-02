@@ -37,48 +37,48 @@ curl -fsSL https://raw.githubusercontent.com/Ururu1000/Skerrio-releases/main/ins
 <tr>
 <td width="50%" valign="top">
 <img src="images/hand.webp" alt="Claude Code has reached its limit: the task in words, ready to go to Codex">
-<h3>It runs out, another takes over</h3>
-Hand the task to another agent, with what was asked, what is left, which files changed and how the last tests went. You read and edit it first. Once the limit is back, the island offers to hand it back.
+<h3>Hand a task to another agent</h3>
+The other agent gets what was asked, what is left, which files changed and how the last tests went. You read and edit it first. Once the limit is back, the island offers to hand it back.
 </td>
 <td width="50%" valign="top">
 <img src="images/permission.webp" alt="Claude Code asks to edit a file: two lines go, in red, and three come, in green, with Deny and Allow below">
-<h3>It asks, you answer</h3>
+<h3>Allow, deny or explain</h3>
 Permission requests and questions come to the notch with the exact command, or the edit line by line: what goes, what comes, what stays. Pick an answer, or say it in your own words. Nothing is approved without a click.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/question.webp" alt="Claude Code has finished: 143 tests passed, 3 files changed, and it asks whether to push the branch, with a field for an answer and a Yes below it">
-<h3>It finishes, you go on</h3>
+<h3>Test results and replies</h3>
 The banner says how the tests went and what your agent asks. One press says yes, or write back right there. Your text goes straight to the agent, in its terminal or its app.
 </td>
 <td width="50%" valign="top">
 <img src="images/limits.webp" alt="Claude Code at work, large, with Codex and Antigravity small beside it, and below them what is left of two plans">
-<h3>All of them at a glance</h3>
+<h3>Every agent on one page</h3>
 One agent stands large, with its current step and Git branch: the one that waits for you, or else the one longest at work. Below is what remains of your Claude Code, Codex or Antigravity plan, with a warning at 10%.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/pick.webp" alt="Claude Code asks which of three icons fits best: moon, waves or lighthouse">
-<h3>It shows, you point</h3>
+<h3>Choose between pictures</h3>
 An agent can ask with two to four pictures instead of words: icons, designs, screenshots. Click one, or say what to change.
 </td>
 <td width="50%" valign="top">
 <img src="images/auto.webp" alt="Claude Code was blocked by auto mode, and the field holds the words that allow the command">
-<h3>It is blocked, you decide</h3>
+<h3>Blocked by auto mode</h3>
 When Claude Code stops because its auto mode refused a command, the card shows which one, with words that allow it already in the field. Nothing goes out until you send them, and auto mode has the last word.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/lid.webp" alt="Two agents at work late in the evening, and the cup with its lid on">
-<h3>You close the lid, they go on</h3>
+<h3>Work with the lid closed</h3>
 The Mac stays awake until your agents are done, then falls asleep by itself. Off until you turn it on.
 </td>
 <td width="50%" valign="top">
 <img src="images/voice.webp" alt="An answer to Claude Code that is being spoken">
-<h3>You talk, it types</h3>
+<h3>Dictate a reply</h3>
 Click the microphone in the field and speak. The Mac itself turns it into text. Needs macOS 26.
 </td>
 </tr>
@@ -86,7 +86,26 @@ Click the microphone in the field and speak. The Mac itself turns it into text. 
 
 Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and **Qwen Code**, each as far as it lets others in: [what works with which](#good-to-know). Any script can use the same banners with `skerrio run npm test`.
 
-## And for the rest of the day
+## For Grok Bot
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/grok-ask.webp" alt="Grok Bot asks to run a command on this Mac: the whole command, with Deny and Allow Once below">
+<h3>Allow or deny its commands</h3>
+When Grok Bot wants to run a command or use an app on your Mac, the whole command comes to the notch. Only a real click allows it, since Grok Bot can move the pointer itself. Comes with version 1.19.
+</td>
+<td width="50%" valign="top">
+<img src="images/grok-chat.webp" alt="A message to Grok Bot and its answer in the notch, with a field to go on">
+<h3>Write to it, read the answer</h3>
+Send a message from any app and read the answer right there, or dictate it. A small white ball beside the camera thinks along until the answer comes.
+</td>
+</tr>
+</table>
+
+Needs Grok Bot on the Mac. Its answers and requests also need macOS 26 and the Accessibility permission: [how it works](#good-to-know).
+
+## Everything else
 
 <img src="images/island.webp" width="100%" alt="The notch opens into a music player, then shows synced lyrics, a file shelf and the state of coding agents, and closes again.">
 
@@ -94,24 +113,24 @@ Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and
 <tr>
 <td width="50%" valign="top">
 <img src="images/player.webp" alt="The player in the notch">
-<h3>Whatever is playing</h3>
+<h3>Player</h3>
 Spotify, Apple Music, browsers and other players: artwork, seeking, one track on repeat, and a choice of where the sound goes. Two-finger swipes change the track and the volume.
 </td>
 <td width="50%" valign="top">
 <img src="images/lyrics.webp" alt="Synced lyrics in the notch">
-<h3>Lyrics, word by word</h3>
+<h3>Synced lyrics</h3>
 Synced lyrics from LRCLIB light up as they are sung. Click a line to jump to it.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/files.webp" alt="The file shelf in the notch">
-<h3>A pocket for files</h3>
+<h3>File shelf</h3>
 Drag files in, change apps, drag them out or send them with AirDrop. New screenshots land here by themselves. A timer and the last 100 copies, with a search, are one click away.
 </td>
 <td width="50%" valign="top">
 <img src="images/airpods.webp" alt="AirPods connected, with the charge of each bud and the case">
-<h3>Quiet answers from macOS</h3>
+<h3>Volume, Focus and AirPods</h3>
 Volume, brightness, charging, Low Power Mode, Focus, and AirPods with the charge of each bud and the case.
 </td>
 </tr>
@@ -130,12 +149,12 @@ Answer or decline from a banner under the notch. Off until you turn it on.
 <tr>
 <td width="50%" valign="top">
 <img src="images/meeting.webp" alt="The rest of the day in the notch, with a Join button for the next meeting">
-<h3>In time for the meeting</h3>
+<h3>Meetings</h3>
 A banner five minutes before and again at the start, with a button that joins on Google Meet, Zoom, Teams and others. Off until you turn it on.
 </td>
 <td width="50%" valign="top">
 <img src="images/mic.webp" alt="The player during a call, with the microphone turned off">
-<h3>Off the air, and wide awake</h3>
+<h3>Microphone and Keep Awake</h3>
 One button mutes the microphone for every app at once. The cup beside it keeps the Mac awake, with its lid closed too if you like, or by itself while your agents work.
 </td>
 </tr>
@@ -176,6 +195,8 @@ Yes, with no ads and no account. If it helps you, buy it a coffee: https://ko-fi
 - **Stay awake while they work** keeps the Mac up until a minute after the last agent is done, with the lid closed as well. It is off at first.
 
 With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app. For whole answers, **Settings → Agents → Limits and More → Whole answers** sets up a connector, if your account lets Grok Bot run one on this computer. It can only show a text.
+
+From version 1.19 on, what Grok Bot asks for on this Mac comes to the notch as well. The island finds that one card in Grok Bot's window, shows the whole command, and presses the button there after you have clicked. It never offers **Always allow**. If another chat is open there, it turns Grok Bot to the one that waits, without bringing the app forward. For a request that needs more than a yes or no, such as a purchase, a banner with **Open** leads to the app. **Settings → Agents → Limits and More → Grok Bot's requests** turns this off.
 
 In every one of these fields you can also speak: hold the microphone at its end and let go when you are done, or click it once and just speak. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
 
@@ -255,7 +276,7 @@ Each one is optional, and **Settings → General → Permissions** shows what is
 | --- | --- |
 | **Automation** | Reading and controlling the current song in Spotify and Music, opening the tab an agent runs in, and typing what you write to it, in Ghostty, Terminal, iTerm2 and cmux. macOS asks for each app. |
 | **System audio recording** | Bars that move with the music. Nothing is recorded or saved. |
-| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, sending what you write to Grok Bot, and showing the beginning of its answer. |
+| **Accessibility** | Replacing the volume and brightness indicators, hiding the system AirPods and Focus banners, showing messages and calls if you turn those on, sending what you write to Grok Bot, showing the beginning of its answer, and passing on your Allow or Deny to it. |
 | **Microphone** | Speaking instead of typing. It listens only from the press of the button until you are done, and the sound isn't saved or sent. |
 | **Calendar** | Today's and tomorrow's meetings, if you turn them on. They are only read. |
 | **The folder of your screenshots** | Putting new ones on the shelf. Other files are left alone. |
@@ -283,6 +304,6 @@ The app collects nothing about you. It goes online only for these things:
 - with a webhook for Grok Bot set up, what you write to it, to Grok Bot's own server. The key stays in your Keychain;
 - if you speak in a language your Mac can't recognize yet, macOS gets it from Apple.
 
-Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac, and Skerrio doesn't write it to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the answer; that is kept in memory only, too. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
+Messages are kept in memory only, until you have seen them. What agents ask and say stays on your Mac, and Skerrio doesn't write it to disk. What you speak is turned into text on the Mac, and the sound isn't kept. With meetings on, your calendar is read and kept in memory only. After you write to Grok Bot, Skerrio looks for its notification for up to half an hour, to show the answer; that is kept in memory only, too. When Grok Bot asks for something on this Mac, Skerrio reads only that card in its window and doesn't keep it. Clipboard history and the file shelf live only in memory and are cleared on quit. Clipboard history can be turned off.
 
 Support is voluntary and goes through Ko-fi, which has its own privacy policy. The app sends nothing there.
