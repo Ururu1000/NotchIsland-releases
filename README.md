@@ -93,7 +93,7 @@ Works with **Claude Code, Codex, Cursor, Antigravity, Grok Build, opencode** and
 <td width="50%" valign="top">
 <img src="images/grok-ask.webp" alt="Grok Bot asks to run a command on this Mac: the whole command, with Deny and Allow Once below">
 <h3>Allow or deny its commands</h3>
-When Grok Bot wants to run a command or use an app on your Mac, the whole command comes to the notch. Only a real click allows it, since Grok Bot can move the pointer itself. Comes with version 1.19.
+When Grok Bot wants to run a command or use an app on your Mac, the whole command comes to the notch. Only a real click allows it, since Grok Bot can move the pointer itself.
 </td>
 <td width="50%" valign="top">
 <img src="images/grok-chat.webp" alt="A message to Grok Bot and its answer in the notch, with a field to go on">
@@ -196,7 +196,7 @@ Yes, with no ads and no account. If it helps you, buy it a coffee: https://ko-fi
 
 With Grok Bot on the Mac, the button with its face on the Agents tab writes a message to it. The beginning of its answer comes up in the notch, taken from its notification; that needs macOS 26 and the Accessibility permission. Without them the answer comes in its app. For whole answers, **Settings → Agents → Limits and More → Whole answers** sets up a connector, if your account lets Grok Bot run one on this computer. It can only show a text.
 
-From version 1.19 on, what Grok Bot asks for on this Mac comes to the notch as well. The island finds that one card in Grok Bot's window, shows the whole command, and presses the button there after you have clicked. It never offers **Always allow**. If another chat is open there, it turns Grok Bot to the one that waits, without bringing the app forward. For a request that needs more than a yes or no, such as a purchase, a banner with **Open** leads to the app. **Settings → Agents → Limits and More → Grok Bot's requests** turns this off.
+What Grok Bot asks for on this Mac comes to the notch as well. The island finds that one card in Grok Bot's window, shows the whole command, and presses the button there after you have clicked. It never offers **Always allow**. If another chat is open there, it turns Grok Bot to the one that waits, without bringing the app forward. For a request that needs more than a yes or no, such as a purchase, a banner with **Open** leads to the app. **Settings → Agents → Limits and More → Grok Bot's requests** turns this off.
 
 In every one of these fields you can also speak: hold the microphone at its end and let go when you are done, or click it once and just speak. The Mac turns speech into text by itself. If it is sure of the words, they are sent after two seconds; if not, they wait for you to check them.
 
